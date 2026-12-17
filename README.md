@@ -1,16 +1,21 @@
-## Hi there 👋
+# Creative Civil Engineer
 
-<!--
-**mohamedisam/mohamedisam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Civil Engineer**
 
-Here are some ideas to get you started:
+Civil engineer since 2015, focused on ports, marine structures, and coastal engineering — and on building practical tools that make engineering work faster and clearer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+
+- 🏗️ **Port & marine structures** — quay walls, berths, and coastal protection works
+- 🌊 **Coastal engineering** — waves, sediment transport, and shoreline processes
+- 🛠️ **Engineering tools** — small apps and calculators for civil engineers, in Arabic and English
+- ✍️ **Writing** — author of the [Creative Civil Engineer](https://sitengineer.blogspot.com) blog
+
+## Connect
+
+- Blog: [Creative Civil Engineer](https://sitengineer.blogspot.com)
+- YouTube: [@CreativeCivilEngineer](https://www.youtube.com/@CreativeCivilEngineer-y7r)
+
+---
+
+*Building tools for the engineers who build the coast.*
